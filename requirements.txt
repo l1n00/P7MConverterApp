@@ -1,3 +1,2 @@
-tkinter>=8.6
-urllib3>=2.0.0
-pathlib>=1.0.1
+# Non ci sono librerie esterne da installare via pip per questo progetto.
+# tkinter e pathlib sono moduli standard di Python.
